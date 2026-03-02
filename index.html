@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guess My Vibe – V20 Stable</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+<section id="screen-start" class="screen active">
+<div class="eyes">👀</div>
+<h1 id="mysteryText"></h1>
+<p class="sub">maybe someone you know…</p>
+<button id="tapReveal">tap to reveal</button>
+
+<div class="daily">
+✨ daily vibe ready
+<button id="openDaily">open</button>
+</div>
+
+<footer>
+13+ · privacy · terms · imprint
+</footer>
+</section>
+
+
+<section id="screen-hold" class="screen">
+<div class="eyes">👀</div>
+<h2>did they guess your vibe?</h2>
+<p>hold to reveal</p>
+
+<div id="holdButton">
+<div id="holdFill"></div>
+<span>HOLD</span>
+</div>
+
+<button class="back" data-back="screen-start">back</button>
+</section>
+
+
+<section id="screen-result" class="screen">
+<div class="eyes">👀</div>
+<h2>your vibe match</h2>
+
+<div class="card">
+<div class="percent">83%</div>
+<p class="closeGuess">they were almost right 👀</p>
+
+<div class="compare">
+
+<div>
+<p class="label">they guessed</p>
+<div class="pill yellow">chaotic ⚡</div>
+</div>
+
+<div>
+<p class="label">you are</p>
+<div class="pill blue">calm 🔵</div>
+</div>
+
+</div>
+
+<p class="waiting">2 more guesses waiting</p>
+</div>
+
+<div class="reactions">
+👀 🔥 💀 💖 😂
+</div>
+
+<button id="sendBack">send vibe back</button>
+
+<div class="shareRow">
+<button id="shareStory">share story</button>
+<button id="shareLink">share link</button>
+<button id="openMore">more</button>
+</div>
+
+<button class="again" data-back="screen-start">again</button>
+</section>
+
+
+<section id="screen-guess" class="screen">
+<div class="eyes">👀</div>
+<h2>guess their vibe</h2>
+
+<div class="modes">
+<button>friends</button>
+<button>crush</button>
+<button>chaos</button>
+</div>
+
+<div class="grid">
+
+<div class="vibe"><span class="dot blue"></span>easy</div>
+<div class="vibe"><span class="dot pink"></span>friendly</div>
+<div class="vibe"><span class="dot purple"></span>shy</div>
+<div class="vibe"><span class="dot green"></span>confident</div>
+<div class="vibe"><span class="dot yellow"></span>funny</div>
+<div class="vibe"><span class="dot blue"></span>grounded</div>
+
+</div>
+
+<div class="actions">
+<button class="back" data-back="screen-result">back</button>
+<button id="sendGuess">send</button>
+</div>
+
+</section>
+
+
+<section id="screen-daily" class="screen">
+<h2>today's vibe about you</h2>
+
+<div class="card">
+<p>people see you as romantic 💗</p>
+<p>send 1 vibe today to keep your streak</p>
+</div>
+
+<button class="back" data-back="screen-start">done</button>
+</section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
